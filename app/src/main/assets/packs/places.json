@@ -1,0 +1,387 @@
+{
+  "pack": "Famous Places",
+  "id": "places",
+  "emoji": "🗺️",
+  "puzzles": [
+    {
+      "id": "places-001",
+      "words": [
+        "PARIS",
+        "BERLIN",
+        "NORWAY",
+        "OXFORD",
+        "BRISTOL",
+        "HAWAII",
+        "ORLANDO",
+        "LONDON",
+        "DALLAS",
+        "SEATTLE",
+        "AFRICA",
+        "SPAIN",
+        "CAIRO",
+        "BRAZIL"
+      ]
+    },
+    {
+      "id": "places-002",
+      "words": [
+        "BATH",
+        "YORK",
+        "ROME",
+        "SYDNEY",
+        "ALASKA",
+        "MADRID",
+        "ATHENS",
+        "CANADA",
+        "AFRICA",
+        "ORLANDO",
+        "DENVER",
+        "BRAZIL",
+        "TOKYO",
+        "TORONTO"
+      ]
+    },
+    {
+      "id": "places-003",
+      "words": [
+        "CANADA",
+        "NAPLES",
+        "JAPAN",
+        "SYDNEY",
+        "KENYA",
+        "DALLAS",
+        "ALASKA",
+        "ATHENS",
+        "TORONTO",
+        "BRAZIL",
+        "DOVER",
+        "ROME",
+        "TOKYO",
+        "HOUSTON"
+      ]
+    },
+    {
+      "id": "places-004",
+      "words": [
+        "ALASKA",
+        "OXFORD",
+        "ROME",
+        "JAPAN",
+        "DUBLIN",
+        "MADRID",
+        "CARDIFF",
+        "DOVER",
+        "DALLAS",
+        "HAWAII",
+        "TORONTO",
+        "CHILE",
+        "CANADA",
+        "SEATTLE"
+      ]
+    },
+    {
+      "id": "places-005",
+      "words": [
+        "BRISTOL",
+        "CHICAGO",
+        "AFRICA",
+        "SPAIN",
+        "CANADA",
+        "ROME",
+        "LONDON",
+        "CAIRO",
+        "MADRID",
+        "PRAGUE",
+        "DUBLIN",
+        "EGYPT",
+        "BRAZIL",
+        "GENEVA"
+      ]
+    },
+    {
+      "id": "places-006",
+      "words": [
+        "DOVER",
+        "CANADA",
+        "DUBLIN",
+        "BOSTON",
+        "TOKYO",
+        "BRISTOL",
+        "CHILE",
+        "PARIS",
+        "SPAIN",
+        "BERLIN",
+        "LISBON",
+        "DENVER",
+        "SYDNEY",
+        "YORK"
+      ]
+    },
+    {
+      "id": "places-007",
+      "words": [
+        "SEATTLE",
+        "ORLANDO",
+        "NAPLES",
+        "NORWAY",
+        "INDIA",
+        "CHINA",
+        "EGYPT",
+        "BRISTOL",
+        "HAWAII",
+        "AFRICA",
+        "VENICE",
+        "DENVER",
+        "BERLIN",
+        "JAPAN"
+      ]
+    },
+    {
+      "id": "places-008",
+      "words": [
+        "INDIA",
+        "TOKYO",
+        "OXFORD",
+        "ROME",
+        "SYDNEY",
+        "FRANCE",
+        "VIENNA",
+        "ORLANDO",
+        "DALLAS",
+        "ATHENS",
+        "ALASKA",
+        "VENICE",
+        "JAPAN",
+        "CAIRO"
+      ]
+    },
+    {
+      "id": "places-009",
+      "words": [
+        "DALLAS",
+        "LONDON",
+        "BRISTOL",
+        "MADRID",
+        "EGYPT",
+        "SWEDEN",
+        "TOKYO",
+        "KENYA",
+        "NORWAY",
+        "SYDNEY",
+        "PERU",
+        "CAIRO",
+        "DUBLIN",
+        "CARDIFF"
+      ]
+    },
+    {
+      "id": "places-010",
+      "words": [
+        "SPAIN",
+        "SWEDEN",
+        "HOUSTON",
+        "DALLAS",
+        "BERLIN",
+        "CHINA",
+        "TORONTO",
+        "SYDNEY",
+        "ROME",
+        "HAWAII",
+        "LONDON",
+        "JAPAN",
+        "SEATTLE",
+        "FLORIDA"
+      ]
+    },
+    {
+      "id": "places-011",
+      "words": [
+        "NAPLES",
+        "ATHENS",
+        "FRANCE",
+        "BATH",
+        "SYDNEY",
+        "CHILE",
+        "CHINA",
+        "BOSTON",
+        "BRAZIL",
+        "CAIRO",
+        "SPAIN",
+        "MEXICO",
+        "INDIA",
+        "CANADA"
+      ]
+    },
+    {
+      "id": "places-012",
+      "words": [
+        "BOSTON",
+        "LISBON",
+        "INDIA",
+        "SPAIN",
+        "OXFORD",
+        "DALLAS",
+        "DENVER",
+        "BRAZIL",
+        "CHILE",
+        "MUNICH",
+        "ALASKA",
+        "SYDNEY",
+        "CANADA",
+        "FRANCE"
+      ]
+    },
+    {
+      "id": "places-013",
+      "words": [
+        "MOSCOW",
+        "KENYA",
+        "SEATTLE",
+        "OXFORD",
+        "CARDIFF",
+        "TOKYO",
+        "DENVER",
+        "INDIA",
+        "TORONTO",
+        "BATH",
+        "SYDNEY",
+        "ATHENS",
+        "FLORIDA",
+        "JAPAN"
+      ]
+    },
+    {
+      "id": "places-014",
+      "words": [
+        "MUNICH",
+        "DUBLIN",
+        "FLORIDA",
+        "OXFORD",
+        "MOSCOW",
+        "DENVER",
+        "PARIS",
+        "SPAIN",
+        "BRAZIL",
+        "LISBON",
+        "BRISTOL",
+        "VENICE",
+        "BOSTON",
+        "DALLAS"
+      ]
+    },
+    {
+      "id": "places-015",
+      "words": [
+        "NAPLES",
+        "BERLIN",
+        "GENEVA",
+        "LISBON",
+        "BRAZIL",
+        "DALLAS",
+        "ATHENS",
+        "LONDON",
+        "BOSTON",
+        "SPAIN",
+        "KENYA",
+        "MUNICH",
+        "CHINA",
+        "PERU"
+      ]
+    },
+    {
+      "id": "places-016",
+      "words": [
+        "EGYPT",
+        "SWEDEN",
+        "MUNICH",
+        "VIENNA",
+        "MOSCOW",
+        "ROME",
+        "OXFORD",
+        "PARIS",
+        "INDIA",
+        "BRISTOL",
+        "GENEVA",
+        "KENYA",
+        "NORWAY",
+        "DUBLIN"
+      ]
+    },
+    {
+      "id": "places-017",
+      "words": [
+        "LONDON",
+        "CHICAGO",
+        "MADRID",
+        "MOSCOW",
+        "FLORIDA",
+        "TOKYO",
+        "BOSTON",
+        "VIENNA",
+        "AFRICA",
+        "CHINA",
+        "SPAIN",
+        "CARDIFF",
+        "CHILE",
+        "GENEVA"
+      ]
+    },
+    {
+      "id": "places-018",
+      "words": [
+        "SEATTLE",
+        "GENEVA",
+        "LISBON",
+        "PARIS",
+        "CHILE",
+        "JAPAN",
+        "BOSTON",
+        "NAPLES",
+        "ATHENS",
+        "ALASKA",
+        "HAWAII",
+        "CARDIFF",
+        "EGYPT",
+        "VENICE"
+      ]
+    },
+    {
+      "id": "places-019",
+      "words": [
+        "FRANCE",
+        "TORONTO",
+        "MADRID",
+        "NAPLES",
+        "PARIS",
+        "DOVER",
+        "DENVER",
+        "PRAGUE",
+        "SEATTLE",
+        "BRAZIL",
+        "DUBLIN",
+        "AFRICA",
+        "HAWAII",
+        "FLORIDA"
+      ]
+    },
+    {
+      "id": "places-020",
+      "words": [
+        "ATHENS",
+        "CAIRO",
+        "NAPLES",
+        "GENEVA",
+        "MOSCOW",
+        "OXFORD",
+        "ORLANDO",
+        "BATH",
+        "TOKYO",
+        "DUBLIN",
+        "TORONTO",
+        "AFRICA",
+        "MUNICH",
+        "VENICE"
+      ]
+    }
+  ]
+}

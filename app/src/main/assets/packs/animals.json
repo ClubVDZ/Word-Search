@@ -1,0 +1,387 @@
+{
+  "pack": "Animals",
+  "id": "animals",
+  "emoji": "🐾",
+  "puzzles": [
+    {
+      "id": "animals-001",
+      "words": [
+        "CAT",
+        "BEAVER",
+        "ELEPHANT",
+        "SHEEP",
+        "FERRET",
+        "NEWT",
+        "COW",
+        "TORTOISE",
+        "HEN",
+        "PANDA",
+        "MOUSE",
+        "HEDGEHOG",
+        "SQUIRREL",
+        "DOG"
+      ]
+    },
+    {
+      "id": "animals-002",
+      "words": [
+        "MOUSE",
+        "TIGER",
+        "TORTOISE",
+        "SALMON",
+        "HEDGEHOG",
+        "PANDA",
+        "RABBIT",
+        "TROUT",
+        "COW",
+        "BAT",
+        "PEACOCK",
+        "SQUIRREL",
+        "FINCH",
+        "ELEPHANT"
+      ]
+    },
+    {
+      "id": "animals-003",
+      "words": [
+        "SQUIRREL",
+        "PIG",
+        "FINCH",
+        "COW",
+        "PEACOCK",
+        "WALRUS",
+        "DOG",
+        "BISON",
+        "ANT",
+        "HEDGEHOG",
+        "ELEPHANT",
+        "HERON",
+        "TORTOISE",
+        "SHEEP"
+      ]
+    },
+    {
+      "id": "animals-004",
+      "words": [
+        "TROUT",
+        "DONKEY",
+        "PEACOCK",
+        "SEAL",
+        "CRAB",
+        "PANDA",
+        "TORTOISE",
+        "HEDGEHOG",
+        "ROBIN",
+        "GOAT",
+        "SQUIRREL",
+        "ELEPHANT",
+        "SNAIL",
+        "HEN"
+      ]
+    },
+    {
+      "id": "animals-005",
+      "words": [
+        "HEDGEHOG",
+        "SNAIL",
+        "SPARROW",
+        "SEAL",
+        "LLAMA",
+        "SQUIRREL",
+        "BISON",
+        "TIGER",
+        "FINCH",
+        "ELEPHANT",
+        "BADGER",
+        "TORTOISE",
+        "ZEBRA",
+        "MOOSE"
+      ]
+    },
+    {
+      "id": "animals-006",
+      "words": [
+        "MONKEY",
+        "COW",
+        "ELEPHANT",
+        "RABBIT",
+        "BEAVER",
+        "DONKEY",
+        "FERRET",
+        "CRAB",
+        "SQUIRREL",
+        "HERON",
+        "TORTOISE",
+        "HORSE",
+        "HEDGEHOG",
+        "BAT"
+      ]
+    },
+    {
+      "id": "animals-007",
+      "words": [
+        "ELEPHANT",
+        "BADGER",
+        "TORTOISE",
+        "TIGER",
+        "SQUIRREL",
+        "HEDGEHOG",
+        "DOLPHIN",
+        "MOUSE",
+        "CAT",
+        "BAT",
+        "CAMEL",
+        "COW",
+        "MONKEY",
+        "BISON"
+      ]
+    },
+    {
+      "id": "animals-008",
+      "words": [
+        "BISON",
+        "FERRET",
+        "ELEPHANT",
+        "TORTOISE",
+        "SEAL",
+        "SQUIRREL",
+        "HEDGEHOG",
+        "SNAIL",
+        "MOOSE",
+        "ZEBRA",
+        "BADGER",
+        "MONKEY",
+        "TOAD",
+        "HERON"
+      ]
+    },
+    {
+      "id": "animals-009",
+      "words": [
+        "DOLPHIN",
+        "SEAL",
+        "KOALA",
+        "DONKEY",
+        "SQUIRREL",
+        "ELEPHANT",
+        "HORSE",
+        "TORTOISE",
+        "CAT",
+        "ROBIN",
+        "MOUSE",
+        "PIGEON",
+        "HEN",
+        "HEDGEHOG"
+      ]
+    },
+    {
+      "id": "animals-010",
+      "words": [
+        "TORTOISE",
+        "HEDGEHOG",
+        "PELICAN",
+        "PIG",
+        "ELEPHANT",
+        "CRAB",
+        "BISON",
+        "HORSE",
+        "HERON",
+        "SQUIRREL",
+        "HEN",
+        "CAMEL",
+        "KOALA",
+        "PIGEON"
+      ]
+    },
+    {
+      "id": "animals-011",
+      "words": [
+        "NEWT",
+        "ZEBRA",
+        "HERON",
+        "DOLPHIN",
+        "HEDGEHOG",
+        "TORTOISE",
+        "ROBIN",
+        "STORK",
+        "HORSE",
+        "KOALA",
+        "MOOSE",
+        "SALMON",
+        "ELEPHANT",
+        "SQUIRREL"
+      ]
+    },
+    {
+      "id": "animals-012",
+      "words": [
+        "SEAL",
+        "PANDA",
+        "ELEPHANT",
+        "SQUIRREL",
+        "FOX",
+        "TORTOISE",
+        "TOAD",
+        "LLAMA",
+        "HEDGEHOG",
+        "CAT",
+        "KOALA",
+        "NEWT",
+        "OWL",
+        "ZEBRA"
+      ]
+    },
+    {
+      "id": "animals-013",
+      "words": [
+        "ELEPHANT",
+        "SQUIRREL",
+        "STORK",
+        "ANT",
+        "CAT",
+        "LLAMA",
+        "SNAIL",
+        "KOALA",
+        "FINCH",
+        "DOG",
+        "BADGER",
+        "ZEBRA",
+        "TORTOISE",
+        "HEDGEHOG"
+      ]
+    },
+    {
+      "id": "animals-014",
+      "words": [
+        "SQUIRREL",
+        "SHEEP",
+        "ELEPHANT",
+        "FERRET",
+        "OTTER",
+        "TORTOISE",
+        "HEDGEHOG",
+        "FINCH",
+        "PIG",
+        "SNAIL",
+        "SEAL",
+        "FOX",
+        "BADGER",
+        "DOG"
+      ]
+    },
+    {
+      "id": "animals-015",
+      "words": [
+        "PELICAN",
+        "SQUIRREL",
+        "ELEPHANT",
+        "WALRUS",
+        "NEWT",
+        "MOOSE",
+        "CAT",
+        "DOLPHIN",
+        "MOUSE",
+        "TORTOISE",
+        "HEDGEHOG",
+        "FINCH",
+        "HORSE",
+        "LLAMA"
+      ]
+    },
+    {
+      "id": "animals-016",
+      "words": [
+        "HEDGEHOG",
+        "KOALA",
+        "BADGER",
+        "BEAVER",
+        "SQUIRREL",
+        "COW",
+        "FINCH",
+        "RABBIT",
+        "CRAB",
+        "TORTOISE",
+        "HEN",
+        "DOG",
+        "PELICAN",
+        "ELEPHANT"
+      ]
+    },
+    {
+      "id": "animals-017",
+      "words": [
+        "DONKEY",
+        "ELEPHANT",
+        "KOALA",
+        "MOOSE",
+        "HORSE",
+        "STORK",
+        "BADGER",
+        "FOX",
+        "TORTOISE",
+        "PELICAN",
+        "OTTER",
+        "SQUIRREL",
+        "HEDGEHOG",
+        "COW"
+      ]
+    },
+    {
+      "id": "animals-018",
+      "words": [
+        "TORTOISE",
+        "TIGER",
+        "DOG",
+        "SHEEP",
+        "SALMON",
+        "ZEBRA",
+        "ELEPHANT",
+        "SQUIRREL",
+        "TOAD",
+        "HEDGEHOG",
+        "ROBIN",
+        "SPARROW",
+        "BEE",
+        "BEAVER"
+      ]
+    },
+    {
+      "id": "animals-019",
+      "words": [
+        "SPARROW",
+        "SNAIL",
+        "TORTOISE",
+        "KOALA",
+        "PIGEON",
+        "TIGER",
+        "ELEPHANT",
+        "SQUIRREL",
+        "GOAT",
+        "OWL",
+        "HEDGEHOG",
+        "HORSE",
+        "CRAB",
+        "DOG"
+      ]
+    },
+    {
+      "id": "animals-020",
+      "words": [
+        "ELEPHANT",
+        "BEAVER",
+        "HEDGEHOG",
+        "SNAIL",
+        "SQUIRREL",
+        "KOALA",
+        "BEE",
+        "OTTER",
+        "COW",
+        "SPARROW",
+        "TORTOISE",
+        "SHEEP",
+        "PEACOCK",
+        "DOLPHIN"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,387 @@
+{
+  "pack": "Nostalgia",
+  "id": "nostalgia",
+  "emoji": "📻",
+  "puzzles": [
+    {
+      "id": "nostalgia-001",
+      "words": [
+        "TELEPHONE",
+        "JIGSAW",
+        "TYPEWRITER",
+        "TROLLEY",
+        "STEAMSHIP",
+        "BROOCH",
+        "VINYL",
+        "CAMEO",
+        "CASSETTE",
+        "CHALK",
+        "COMB",
+        "TELEGRAM",
+        "DOILY",
+        "GRAMOPHONE"
+      ]
+    },
+    {
+      "id": "nostalgia-002",
+      "words": [
+        "BROOCH",
+        "PARLOUR",
+        "SEASIDE",
+        "MARBLES",
+        "NEWSREEL",
+        "SKIPPING",
+        "COCOA",
+        "BOWLER",
+        "SIXPENCE",
+        "SLATE",
+        "CAROUSEL",
+        "STEAMSHIP",
+        "TELEGRAM",
+        "DOILY"
+      ]
+    },
+    {
+      "id": "nostalgia-003",
+      "words": [
+        "HOPSCOTCH",
+        "KNITTING",
+        "STAMP",
+        "MILKMAN",
+        "NEWSREEL",
+        "BOWLER",
+        "DOILY",
+        "POSTCARD",
+        "MARBLES",
+        "TELEGRAM",
+        "WIRELESS",
+        "TRAMWAY",
+        "VINYL",
+        "PENNY"
+      ]
+    },
+    {
+      "id": "nostalgia-004",
+      "words": [
+        "SEWING",
+        "MANGLE",
+        "DOILY",
+        "HOPSCOTCH",
+        "BANDSTAND",
+        "CRAVAT",
+        "ATTIC",
+        "JUKEBOX",
+        "WIRELESS",
+        "JIGSAW",
+        "SIXPENCE",
+        "PIPE",
+        "CAROUSEL",
+        "NEWSREEL"
+      ]
+    },
+    {
+      "id": "nostalgia-005",
+      "words": [
+        "GRAMOPHONE",
+        "NEWSREEL",
+        "COCOA",
+        "INKWELL",
+        "ATTIC",
+        "MILKMAN",
+        "SCRAPBOOK",
+        "BOWLER",
+        "TRAMWAY",
+        "HOPSCOTCH",
+        "TROLLEY",
+        "TYPEWRITER",
+        "PARLOUR",
+        "SIXPENCE"
+      ]
+    },
+    {
+      "id": "nostalgia-006",
+      "words": [
+        "PIPE",
+        "DIARY",
+        "TRAMWAY",
+        "GASLAMP",
+        "SLATE",
+        "TELEPHONE",
+        "DARNING",
+        "WIRELESS",
+        "BANDSTAND",
+        "GARTER",
+        "CAROUSEL",
+        "CASSETTE",
+        "SKIPPING",
+        "PARASOL"
+      ]
+    },
+    {
+      "id": "nostalgia-007",
+      "words": [
+        "JUKEBOX",
+        "POSTCARD",
+        "PARLOUR",
+        "ATTIC",
+        "CASSETTE",
+        "CAROUSEL",
+        "CAMEO",
+        "SIXPENCE",
+        "DOILY",
+        "JIGSAW",
+        "HOPSCOTCH",
+        "ZEPPELIN",
+        "PIPE",
+        "BOWLER"
+      ]
+    },
+    {
+      "id": "nostalgia-008",
+      "words": [
+        "DOILY",
+        "ATTIC",
+        "SCRAPBOOK",
+        "BANDSTAND",
+        "CAMEO",
+        "STAMP",
+        "GRAMOPHONE",
+        "MARBLES",
+        "STEAMSHIP",
+        "CHALK",
+        "WIRELESS",
+        "VINYL",
+        "SIXPENCE",
+        "SEASIDE"
+      ]
+    },
+    {
+      "id": "nostalgia-009",
+      "words": [
+        "SKIPPING",
+        "SIXPENCE",
+        "PARLOUR",
+        "BONNET",
+        "MANGLE",
+        "STEAMSHIP",
+        "WIRELESS",
+        "CASSETTE",
+        "HOPSCOTCH",
+        "DOILY",
+        "DIARY",
+        "RADIO",
+        "SEWING",
+        "COCOA"
+      ]
+    },
+    {
+      "id": "nostalgia-010",
+      "words": [
+        "SEWING",
+        "STAMP",
+        "SLATE",
+        "GRAMOPHONE",
+        "CRAVAT",
+        "SIXPENCE",
+        "WIRELESS",
+        "CAROUSEL",
+        "VINYL",
+        "PENNY",
+        "HOPSCOTCH",
+        "COMB",
+        "MANGLE",
+        "NEWSREEL"
+      ]
+    },
+    {
+      "id": "nostalgia-011",
+      "words": [
+        "SEWING",
+        "MANGLE",
+        "TYPEWRITER",
+        "WIRELESS",
+        "PIPE",
+        "TRAMWAY",
+        "CAROUSEL",
+        "SEASIDE",
+        "STAMP",
+        "STEAMSHIP",
+        "CHALK",
+        "SLATE",
+        "SKIPPING",
+        "SIXPENCE"
+      ]
+    },
+    {
+      "id": "nostalgia-012",
+      "words": [
+        "GARTER",
+        "STEAMSHIP",
+        "TRAMWAY",
+        "WIRELESS",
+        "SEASIDE",
+        "STAMP",
+        "ZEPPELIN",
+        "GASLAMP",
+        "COCOA",
+        "NEWSREEL",
+        "SKIPPING",
+        "BANDSTAND",
+        "SLATE",
+        "LANTERN"
+      ]
+    },
+    {
+      "id": "nostalgia-013",
+      "words": [
+        "INKWELL",
+        "KNITTING",
+        "DIARY",
+        "WIRELESS",
+        "JIGSAW",
+        "TELEGRAM",
+        "BROOCH",
+        "SKIPPING",
+        "PARASOL",
+        "SEASIDE",
+        "CHALK",
+        "ATTIC",
+        "SIXPENCE",
+        "SCRAPBOOK"
+      ]
+    },
+    {
+      "id": "nostalgia-014",
+      "words": [
+        "CAMEO",
+        "VINYL",
+        "MILKMAN",
+        "SIXPENCE",
+        "ATTIC",
+        "HOPSCOTCH",
+        "KNITTING",
+        "GRAMOPHONE",
+        "SCRAPBOOK",
+        "SEASIDE",
+        "GASLAMP",
+        "GARTER",
+        "WIRELESS",
+        "JUKEBOX"
+      ]
+    },
+    {
+      "id": "nostalgia-015",
+      "words": [
+        "POSTCARD",
+        "INKWELL",
+        "CAROUSEL",
+        "PENNY",
+        "GASLAMP",
+        "MARBLES",
+        "BROOCH",
+        "TELEPHONE",
+        "NEWSREEL",
+        "BOWLER",
+        "TROLLEY",
+        "CAMEO",
+        "GRAMOPHONE",
+        "TELEGRAM"
+      ]
+    },
+    {
+      "id": "nostalgia-016",
+      "words": [
+        "TELEGRAM",
+        "GRAMOPHONE",
+        "SEWING",
+        "TROLLEY",
+        "SKIPPING",
+        "CASSETTE",
+        "PENNY",
+        "TRAMWAY",
+        "GASLAMP",
+        "STEAMSHIP",
+        "DARNING",
+        "CAROUSEL",
+        "VINYL",
+        "GARTER"
+      ]
+    },
+    {
+      "id": "nostalgia-017",
+      "words": [
+        "NEWSREEL",
+        "SCRAPBOOK",
+        "SLATE",
+        "CAMEO",
+        "KNITTING",
+        "BANDSTAND",
+        "SIXPENCE",
+        "PIPE",
+        "DIARY",
+        "MILKMAN",
+        "JUKEBOX",
+        "BOWLER",
+        "STEAMSHIP",
+        "ATTIC"
+      ]
+    },
+    {
+      "id": "nostalgia-018",
+      "words": [
+        "STEAMSHIP",
+        "TRAMWAY",
+        "MARBLES",
+        "BROOCH",
+        "BOWLER",
+        "BONNET",
+        "TYPEWRITER",
+        "BANDSTAND",
+        "STAMP",
+        "GRAMOPHONE",
+        "DARNING",
+        "POSTCARD",
+        "DOILY",
+        "KNITTING"
+      ]
+    },
+    {
+      "id": "nostalgia-019",
+      "words": [
+        "STAMP",
+        "BONNET",
+        "STEAMSHIP",
+        "ZEPPELIN",
+        "MARBLES",
+        "KNITTING",
+        "INKWELL",
+        "CHALK",
+        "SKIPPING",
+        "RADIO",
+        "DIARY",
+        "SCRAPBOOK",
+        "CASSETTE",
+        "PARASOL"
+      ]
+    },
+    {
+      "id": "nostalgia-020",
+      "words": [
+        "CRAVAT",
+        "NEWSREEL",
+        "COCOA",
+        "ZEPPELIN",
+        "COMB",
+        "TYPEWRITER",
+        "DIARY",
+        "MARBLES",
+        "TELEPHONE",
+        "CAMEO",
+        "SKIPPING",
+        "BOWLER",
+        "POSTCARD",
+        "PENNY"
+      ]
+    }
+  ]
+}

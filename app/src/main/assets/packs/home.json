@@ -1,0 +1,387 @@
+{
+  "pack": "Around the Home",
+  "id": "home",
+  "emoji": "🏠",
+  "puzzles": [
+    {
+      "id": "home-001",
+      "words": [
+        "SHELF",
+        "FIREPLACE",
+        "BOOKCASE",
+        "CLOCK",
+        "DOORBELL",
+        "CELLAR",
+        "BEDROOM",
+        "KNIFE",
+        "TEAPOT",
+        "WARDROBE",
+        "TABLE",
+        "SLIPPERS",
+        "CURTAIN",
+        "CUPBOARD"
+      ]
+    },
+    {
+      "id": "home-002",
+      "words": [
+        "CUPBOARD",
+        "BOOKCASE",
+        "BEDROOM",
+        "PLATE",
+        "ARMCHAIR",
+        "KNIFE",
+        "TOWEL",
+        "SLIPPERS",
+        "VASE",
+        "RADIATOR",
+        "PANTRY",
+        "DOORBELL",
+        "DUSTER",
+        "TABLE"
+      ]
+    },
+    {
+      "id": "home-003",
+      "words": [
+        "ARMCHAIR",
+        "CUPBOARD",
+        "DOORMAT",
+        "CURTAIN",
+        "CHAIR",
+        "SPOON",
+        "WINDOW",
+        "VASE",
+        "SLIPPERS",
+        "BOOKCASE",
+        "BEDROOM",
+        "DRAWER",
+        "DOORBELL",
+        "FIREPLACE"
+      ]
+    },
+    {
+      "id": "home-004",
+      "words": [
+        "TEAPOT",
+        "ARMCHAIR",
+        "RADIATOR",
+        "BASKET",
+        "STOOL",
+        "CLOCK",
+        "SLIPPERS",
+        "PANTRY",
+        "CUPBOARD",
+        "WARDROBE",
+        "MIRROR",
+        "CUSHION",
+        "SOFA",
+        "BOOKCASE"
+      ]
+    },
+    {
+      "id": "home-005",
+      "words": [
+        "RADIATOR",
+        "PLATE",
+        "SAUCER",
+        "SLIPPERS",
+        "APRON",
+        "HALLWAY",
+        "HOOVER",
+        "WARDROBE",
+        "CUPBOARD",
+        "TOASTER",
+        "FIREPLACE",
+        "DRAWER",
+        "CARPET",
+        "DOORBELL"
+      ]
+    },
+    {
+      "id": "home-006",
+      "words": [
+        "WARDROBE",
+        "CUPBOARD",
+        "PILLOW",
+        "SHELF",
+        "CURTAIN",
+        "CHAIR",
+        "BOOKCASE",
+        "CANDLE",
+        "BLANKET",
+        "RADIATOR",
+        "CARPET",
+        "FIREPLACE",
+        "CELLAR",
+        "SLIPPERS"
+      ]
+    },
+    {
+      "id": "home-007",
+      "words": [
+        "VASE",
+        "APRON",
+        "WARDROBE",
+        "SPOON",
+        "FIREPLACE",
+        "MIRROR",
+        "STOOL",
+        "RADIATOR",
+        "TEAPOT",
+        "CUPBOARD",
+        "PANTRY",
+        "DOORMAT",
+        "ARMCHAIR",
+        "SLIPPERS"
+      ]
+    },
+    {
+      "id": "home-008",
+      "words": [
+        "SAUCER",
+        "ARMCHAIR",
+        "PILLOW",
+        "WARDROBE",
+        "RADIATOR",
+        "VASE",
+        "SLIPPERS",
+        "FIREPLACE",
+        "DOORBELL",
+        "HOOVER",
+        "SHELF",
+        "TOWEL",
+        "LANDING",
+        "BUCKET"
+      ]
+    },
+    {
+      "id": "home-009",
+      "words": [
+        "WARDROBE",
+        "CUSHION",
+        "BOOKCASE",
+        "COASTER",
+        "ARMCHAIR",
+        "PANTRY",
+        "BROOM",
+        "RADIATOR",
+        "CANDLE",
+        "FIREPLACE",
+        "SHELF",
+        "HOOVER",
+        "HALLWAY",
+        "CUPBOARD"
+      ]
+    },
+    {
+      "id": "home-010",
+      "words": [
+        "CHAIR",
+        "DOORBELL",
+        "RADIATOR",
+        "STOOL",
+        "SPOON",
+        "TOWEL",
+        "SLIPPERS",
+        "FIREPLACE",
+        "WARDROBE",
+        "CANDLE",
+        "TABLE",
+        "PILLOW",
+        "PANTRY",
+        "CUPBOARD"
+      ]
+    },
+    {
+      "id": "home-011",
+      "words": [
+        "FIREPLACE",
+        "TOASTER",
+        "BOOKCASE",
+        "SLIPPERS",
+        "CUSHION",
+        "LAMP",
+        "CURTAIN",
+        "WARDROBE",
+        "APRON",
+        "HOOVER",
+        "DOORBELL",
+        "CUPBOARD",
+        "COASTER",
+        "FRAME"
+      ]
+    },
+    {
+      "id": "home-012",
+      "words": [
+        "FIREPLACE",
+        "DOORBELL",
+        "DOORMAT",
+        "SHELF",
+        "CARPET",
+        "CELLAR",
+        "RADIATOR",
+        "SLIPPERS",
+        "CUPBOARD",
+        "BOOKCASE",
+        "KNIFE",
+        "LANDING",
+        "BLANKET",
+        "WINDOW"
+      ]
+    },
+    {
+      "id": "home-013",
+      "words": [
+        "BUCKET",
+        "VASE",
+        "BOOKCASE",
+        "DUSTER",
+        "RADIATOR",
+        "CARPET",
+        "CURTAIN",
+        "KNIFE",
+        "SAUCER",
+        "WARDROBE",
+        "ARMCHAIR",
+        "CUPBOARD",
+        "SLIPPERS",
+        "DRAWER"
+      ]
+    },
+    {
+      "id": "home-014",
+      "words": [
+        "COASTER",
+        "ARMCHAIR",
+        "KETTLE",
+        "PLATE",
+        "DOORBELL",
+        "TOWEL",
+        "BOOKCASE",
+        "SAUCER",
+        "RADIATOR",
+        "BASKET",
+        "TABLE",
+        "WARDROBE",
+        "CLOCK",
+        "SLIPPERS"
+      ]
+    },
+    {
+      "id": "home-015",
+      "words": [
+        "WARDROBE",
+        "DRAWER",
+        "BEDROOM",
+        "LAMP",
+        "RADIATOR",
+        "BOOKCASE",
+        "CUPBOARD",
+        "DOORBELL",
+        "LADDER",
+        "ARMCHAIR",
+        "TABLE",
+        "CELLAR",
+        "SPOON",
+        "COASTER"
+      ]
+    },
+    {
+      "id": "home-016",
+      "words": [
+        "BEDROOM",
+        "RADIATOR",
+        "FIREPLACE",
+        "CUPBOARD",
+        "ARMCHAIR",
+        "WARDROBE",
+        "TOASTER",
+        "DOORBELL",
+        "LAMP",
+        "WINDOW",
+        "DRAWER",
+        "FRAME",
+        "SOFA",
+        "DUSTER"
+      ]
+    },
+    {
+      "id": "home-017",
+      "words": [
+        "BOOKCASE",
+        "CUPBOARD",
+        "COASTER",
+        "SOFA",
+        "TABLE",
+        "CUSHION",
+        "WARDROBE",
+        "BUCKET",
+        "CANDLE",
+        "VASE",
+        "SLIPPERS",
+        "FIREPLACE",
+        "DOORBELL",
+        "FRAME"
+      ]
+    },
+    {
+      "id": "home-018",
+      "words": [
+        "CUPBOARD",
+        "BROOM",
+        "SLIPPERS",
+        "WINDOW",
+        "ARMCHAIR",
+        "DOORBELL",
+        "FIREPLACE",
+        "LANDING",
+        "MIRROR",
+        "CANDLE",
+        "CHAIR",
+        "SOFA",
+        "RADIATOR",
+        "BLANKET"
+      ]
+    },
+    {
+      "id": "home-019",
+      "words": [
+        "SLIPPERS",
+        "CELLAR",
+        "CUPBOARD",
+        "ARMCHAIR",
+        "WARDROBE",
+        "DRAWER",
+        "DUSTER",
+        "BUCKET",
+        "RADIATOR",
+        "CLOCK",
+        "PANTRY",
+        "FIREPLACE",
+        "DOORMAT",
+        "SPOON"
+      ]
+    },
+    {
+      "id": "home-020",
+      "words": [
+        "SOFA",
+        "WARDROBE",
+        "FRAME",
+        "RADIATOR",
+        "FIREPLACE",
+        "TOASTER",
+        "DOORBELL",
+        "SLIPPERS",
+        "PLATE",
+        "ARMCHAIR",
+        "HOOVER",
+        "MIRROR",
+        "CANDLE",
+        "BEDROOM"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,387 @@
+{
+  "pack": "Garden & Flowers",
+  "id": "garden",
+  "emoji": "🌷",
+  "puzzles": [
+    {
+      "id": "garden-001",
+      "words": [
+        "SNOWDROP",
+        "SHRUB",
+        "PRIMROSE",
+        "STEM",
+        "GREENHOUSE",
+        "HEDGE",
+        "BLOSSOM",
+        "NETTLE",
+        "ALLOTMENT",
+        "PETAL",
+        "TROWEL",
+        "MARIGOLD",
+        "ROSE",
+        "GERANIUM"
+      ]
+    },
+    {
+      "id": "garden-002",
+      "words": [
+        "COMPOST",
+        "NETTLE",
+        "FOXGLOVE",
+        "BRAMBLE",
+        "PRIMROSE",
+        "GREENHOUSE",
+        "TRELLIS",
+        "GERANIUM",
+        "DAHLIA",
+        "BUD",
+        "SUNFLOWER",
+        "LILY",
+        "MARIGOLD",
+        "MOSS"
+      ]
+    },
+    {
+      "id": "garden-003",
+      "words": [
+        "MARIGOLD",
+        "TRELLIS",
+        "CLOVER",
+        "BLUEBELL",
+        "HOLLY",
+        "SHRUB",
+        "SUNFLOWER",
+        "TULIP",
+        "CROCUS",
+        "PEONY",
+        "GERANIUM",
+        "SPADE",
+        "SNOWDROP",
+        "PRIMROSE"
+      ]
+    },
+    {
+      "id": "garden-004",
+      "words": [
+        "CROCUS",
+        "LAVENDER",
+        "GERANIUM",
+        "FOXGLOVE",
+        "PEONY",
+        "PANSY",
+        "TROWEL",
+        "GREENHOUSE",
+        "SUNFLOWER",
+        "BLOSSOM",
+        "HOLLY",
+        "DAISY",
+        "SNOWDROP",
+        "BRAMBLE"
+      ]
+    },
+    {
+      "id": "garden-005",
+      "words": [
+        "FOXGLOVE",
+        "SUNFLOWER",
+        "LAVENDER",
+        "MARIGOLD",
+        "TULIP",
+        "IVY",
+        "HOLLY",
+        "ALLOTMENT",
+        "NETTLE",
+        "GERANIUM",
+        "SHRUB",
+        "POPPY",
+        "SEED",
+        "DAHLIA"
+      ]
+    },
+    {
+      "id": "garden-006",
+      "words": [
+        "SNOWDROP",
+        "RAKE",
+        "GREENHOUSE",
+        "LAVENDER",
+        "PEONY",
+        "SPADE",
+        "ALLOTMENT",
+        "CROCUS",
+        "TRELLIS",
+        "MARIGOLD",
+        "STEM",
+        "BUD",
+        "PRIMROSE",
+        "FERN"
+      ]
+    },
+    {
+      "id": "garden-007",
+      "words": [
+        "NETTLE",
+        "IVY",
+        "TULIP",
+        "LAVENDER",
+        "BUD",
+        "BRAMBLE",
+        "MARIGOLD",
+        "RAKE",
+        "ORCHID",
+        "GERANIUM",
+        "SUNFLOWER",
+        "BLOSSOM",
+        "PRIMROSE",
+        "ALLOTMENT"
+      ]
+    },
+    {
+      "id": "garden-008",
+      "words": [
+        "BIRCH",
+        "BLUEBELL",
+        "HOLLY",
+        "GERANIUM",
+        "ROSE",
+        "TULIP",
+        "GREENHOUSE",
+        "ALLOTMENT",
+        "FERN",
+        "SEED",
+        "BLOSSOM",
+        "ORCHID",
+        "SUNFLOWER",
+        "MARIGOLD"
+      ]
+    },
+    {
+      "id": "garden-009",
+      "words": [
+        "ORCHID",
+        "FOXGLOVE",
+        "CLOVER",
+        "COMPOST",
+        "BUD",
+        "MARIGOLD",
+        "GERANIUM",
+        "TULIP",
+        "GREENHOUSE",
+        "DAHLIA",
+        "DAISY",
+        "BLOSSOM",
+        "PRIMROSE",
+        "BLUEBELL"
+      ]
+    },
+    {
+      "id": "garden-010",
+      "words": [
+        "PRIMROSE",
+        "STEM",
+        "ALLOTMENT",
+        "DAISY",
+        "ROSE",
+        "SNOWDROP",
+        "FERN",
+        "SUNFLOWER",
+        "LAWN",
+        "IVY",
+        "RAKE",
+        "GREENHOUSE",
+        "MARIGOLD",
+        "THISTLE"
+      ]
+    },
+    {
+      "id": "garden-011",
+      "words": [
+        "PEONY",
+        "DAISY",
+        "FOXGLOVE",
+        "BIRCH",
+        "POND",
+        "LAVENDER",
+        "PANSY",
+        "HEDGE",
+        "PRIMROSE",
+        "PETAL",
+        "RAKE",
+        "SUNFLOWER",
+        "SNOWDROP",
+        "MARIGOLD"
+      ]
+    },
+    {
+      "id": "garden-012",
+      "words": [
+        "LAWN",
+        "SHRUB",
+        "FOXGLOVE",
+        "BRAMBLE",
+        "COMPOST",
+        "DAHLIA",
+        "HOLLY",
+        "CLOVER",
+        "BLOSSOM",
+        "PRIMROSE",
+        "GREENHOUSE",
+        "BLUEBELL",
+        "LAVENDER",
+        "GERANIUM"
+      ]
+    },
+    {
+      "id": "garden-013",
+      "words": [
+        "PANSY",
+        "SPADE",
+        "POTTING",
+        "GREENHOUSE",
+        "CLOVER",
+        "BLUEBELL",
+        "ROOT",
+        "TROWEL",
+        "GERANIUM",
+        "ORCHID",
+        "RAKE",
+        "ALLOTMENT",
+        "SUNFLOWER",
+        "MARIGOLD"
+      ]
+    },
+    {
+      "id": "garden-014",
+      "words": [
+        "BLUEBELL",
+        "ALLOTMENT",
+        "BRAMBLE",
+        "MOSS",
+        "LAVENDER",
+        "SEED",
+        "DAISY",
+        "GERANIUM",
+        "FOXGLOVE",
+        "HEDGE",
+        "NETTLE",
+        "TRELLIS",
+        "SNOWDROP",
+        "PANSY"
+      ]
+    },
+    {
+      "id": "garden-015",
+      "words": [
+        "CLOVER",
+        "SEED",
+        "MARIGOLD",
+        "SHRUB",
+        "DAHLIA",
+        "GERANIUM",
+        "HOLLY",
+        "LAWN",
+        "BLUEBELL",
+        "ALLOTMENT",
+        "BIRCH",
+        "FOXGLOVE",
+        "POTTING",
+        "GREENHOUSE"
+      ]
+    },
+    {
+      "id": "garden-016",
+      "words": [
+        "DAISY",
+        "ALLOTMENT",
+        "ORCHID",
+        "HEDGE",
+        "DAHLIA",
+        "LAVENDER",
+        "MARIGOLD",
+        "GREENHOUSE",
+        "BIRCH",
+        "FOXGLOVE",
+        "PRIMROSE",
+        "PETAL",
+        "ROSE",
+        "POTTING"
+      ]
+    },
+    {
+      "id": "garden-017",
+      "words": [
+        "STEM",
+        "NETTLE",
+        "SNOWDROP",
+        "FOXGLOVE",
+        "ALLOTMENT",
+        "POPPY",
+        "DAHLIA",
+        "PEONY",
+        "WILLOW",
+        "GERANIUM",
+        "BLUEBELL",
+        "LILY",
+        "SPADE",
+        "LAVENDER"
+      ]
+    },
+    {
+      "id": "garden-018",
+      "words": [
+        "PRIMROSE",
+        "POTTING",
+        "THISTLE",
+        "TRELLIS",
+        "FOXGLOVE",
+        "GERANIUM",
+        "POPPY",
+        "TROWEL",
+        "SHRUB",
+        "SNOWDROP",
+        "GREENHOUSE",
+        "LAVENDER",
+        "POND",
+        "DAHLIA"
+      ]
+    },
+    {
+      "id": "garden-019",
+      "words": [
+        "MARIGOLD",
+        "BLOSSOM",
+        "POPPY",
+        "SNOWDROP",
+        "PRIMROSE",
+        "ROSE",
+        "BLUEBELL",
+        "BUD",
+        "LAWN",
+        "TULIP",
+        "GREENHOUSE",
+        "SEED",
+        "ALLOTMENT",
+        "SPADE"
+      ]
+    },
+    {
+      "id": "garden-020",
+      "words": [
+        "LAVENDER",
+        "LILY",
+        "GREENHOUSE",
+        "RAKE",
+        "SNOWDROP",
+        "TULIP",
+        "TRELLIS",
+        "ROSE",
+        "MARIGOLD",
+        "ALLOTMENT",
+        "DAHLIA",
+        "POPPY",
+        "THISTLE",
+        "PRIMROSE"
+      ]
+    }
+  ]
+}

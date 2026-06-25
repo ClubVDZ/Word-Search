@@ -1,0 +1,40 @@
+{
+  "packs": [
+    {
+      "id": "animals",
+      "name": "Animals",
+      "emoji": "🐾",
+      "file": "packs/animals.json"
+    },
+    {
+      "id": "foods",
+      "name": "Foods",
+      "emoji": "🍞",
+      "file": "packs/foods.json"
+    },
+    {
+      "id": "places",
+      "name": "Famous Places",
+      "emoji": "🗺️",
+      "file": "packs/places.json"
+    },
+    {
+      "id": "home",
+      "name": "Around the Home",
+      "emoji": "🏠",
+      "file": "packs/home.json"
+    },
+    {
+      "id": "garden",
+      "name": "Garden & Flowers",
+      "emoji": "🌷",
+      "file": "packs/garden.json"
+    },
+    {
+      "id": "nostalgia",
+      "name": "Nostalgia",
+      "emoji": "📻",
+      "file": "packs/nostalgia.json"
+    }
+  ]
+}
